@@ -224,7 +224,7 @@ console.log(`Resolver is ${ageInDays} days old`)
 ### Sepolia Testnet
 
 **Version:** 0.2.4-beta  
-**Date:** December 7, 2025  
+**Date:** December 23, 2025  
 **Network:** Sepolia (Chain ID: 11155111)  
 **Status:** ✅ Live and operational (Deployment 01 - Resolver Review System)
 
@@ -232,11 +232,11 @@ console.log(`Resolver is ${ageInDays} days old`)
 
 | Contract | Address | Verified |
 |----------|---------|----------|
-| ECS Registry | `0xb09C149664773bFA88B72FA41437AdADcB8bF5B4` | [✅ View](https://sepolia.etherscan.io/address/0xb09C149664773bFA88B72FA41437AdADcB8bF5B4) |
-| ECS Registrar | `0xD1399C6879EA5A92eB25ee8A0512c7a4fC0DDc6b` | [✅ View](https://sepolia.etherscan.io/address/0xD1399C6879EA5A92eB25ee8A0512c7a4fC0DDc6b) |
-| Credential Resolver (Implementation) | `0x9eC339D221dB86e5bcfB12B7861b3F8e41a5D5d9` | [✅ View](https://sepolia.etherscan.io/address/0x9eC339D221dB86e5bcfB12B7861b3F8e41a5D5d9) |
-| Credential Resolver Factory | `0x9b2d7A50bb15F5147c2cf46f05FBfD0E931AB77A` | [✅ View](https://sepolia.etherscan.io/address/0x9b2d7A50bb15F5147c2cf46f05FBfD0E931AB77A) |
-| Credential Resolver (Clone - name-stars) | `0xc8028D202838FF7D14835c75906A07839837C160` | [View](https://sepolia.etherscan.io/address/0xc8028D202838FF7D14835c75906A07839837C160) |
+| ECS Registry | `0x1cc0e6c3b645d7751de7ff7ce7d17cd228e4a4f2` | [✅ View](https://sepolia.etherscan.io/address/0x1cc0e6c3b645d7751de7ff7ce7d17cd228e4a4f2) |
+| ECS Registrar | `0x86a67901820da1e3523Db67d02083C0a08170b37` | [✅ View](https://sepolia.etherscan.io/address/0x86a67901820da1e3523Db67d02083C0a08170b37) |
+| Credential Resolver (Implementation) | `0x7F7e3EA29fd74cfA4672eD2F1995d7DD6988d06f` | [✅ View](https://sepolia.etherscan.io/address/0x7F7e3EA29fd74cfA4672eD2F1995d7DD6988d06f) |
+| Credential Resolver Factory | `0xb5b31DEb61f6b9Dd61b222ad50084e11EF53B8E3` | [✅ View](https://sepolia.etherscan.io/address/0xb5b31DEb61f6b9Dd61b222ad50084e11EF53B8E3) |
+| Credential Resolver (Clone - name-stars) | `0xe8e6ce67A5E4B19e21c2825f3485D8446E1d534c` | [View](https://sepolia.etherscan.io/address/0xe8e6ce67A5E4B19e21c2825f3485D8446E1d534c) |
 
 > **New in v0.2.1:** Resolver review system for admin trust ratings + OwnableUpgradeable pattern for clones
 

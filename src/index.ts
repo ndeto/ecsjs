@@ -18,7 +18,7 @@ export type { Chain, PublicClient }
 // Known ECS Registry addresses by chain
 const ECS_REGISTRY_ADDRESSES: Record<number, `0x${string}`> = {
   1: '0x0000000000000000000000000000000000000000', // Mainnet (not deployed yet)
-  11155111: '0x1Cc0E6c3B645D7751DE7Ff7ce7d17cD228e4a4F2' // Sepolia (Dec 7, 2025 - deployment 01 - Resolver Review System)
+  11155111: '0x1Cc0E6c3B645D7751DE7Ff7ce7d17cD228e4a4F2' // Sepolia (Dec 23, 2025 - deployment 01 - Resolver Review System)
 }
 
 /**
